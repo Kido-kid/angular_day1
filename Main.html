@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html  lang="en">
+    <head>
+        <title>Angular</title>
+        <style>
+            body{
+                background-color: #fff3e0;
+            }
+            .heading--main{
+                font-size: 36px;
+                color: #dd0031;  /*  #c74d9a; */
+                text-align: center;
+                margin-right: 5px;
+                
+            }
+            .routes{
+                display: flex;
+                gap: 15px;
+                font-size: 18px;
+                margin-top: 10px;
+                justify-content: space-around;
+                margin-bottom: 20px;
+
+                a{
+                    text-decoration: none;
+                    color: #c1697c;
+                }
+                a:hover{
+                        text-decoration: underline;
+                        color: #000000;
+                    }
+
+                a.active{
+                    color: #dd0031;
+                }
+            }
+
+        </style>
+    </head>
+
+    <body>
+        <header>
+            <h1 class="heading--main">Angular Framework</h1>
+            <nav class="routes">
+                <a href="#/">Introduction</a>
+                <a href="#/Evolution">Angular Evolution</a>
+                <a href="#/SPAvsMPA">SPA VS MPA</a>
+                <a href="#/deprecated">Angular 17/18 Deprecated Features</a>
+                <a href="#/new">Angular New version</a>
+            </nav>
+        </header>
+        <main id="app"></main>
+        <script type="module" src="/main.js"></script>
+
+    </body>
+</html>
